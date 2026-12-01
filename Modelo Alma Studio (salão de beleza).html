@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Alma Studio | Salão de beleza</title>
+<meta name="description" content="Cabelo, unhas, sobrancelhas e maquiagem. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF5F2;--bg2:#fff;--tx:#2B1B22;--mut:#7A6670;--ac:#B5546F;--ac2:#F0C9D2;--ln:#EBDDDA;--dk:#3A1F2B;--r:18px;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1A1116;--bg2:#24171E;--tx:#F7EDEF;--mut:#B9A5AD;--ac:#E58AA3;--ac2:#4A2735;--ln:#37242C;--dk:#0F0A0D}}
+:root[data-theme="dark"]{--bg:#1A1116;--bg2:#24171E;--tx:#F7EDEF;--mut:#B9A5AD;--ac:#E58AA3;--ac2:#4A2735;--ln:#37242C;--dk:#0F0A0D}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Poppins,Segoe UI,Arial,sans-serif;line-height:1.65}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.15;margin:0}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+.rb{background:var(--dk);color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.rb a{color:#fff;font-weight:600;margin-left:8px;text-decoration:underline}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:62px}
+.lg{font-family:'Playfair Display',Georgia,serif;font-size:22px;font-weight:700;color:var(--ac);text-decoration:none}
+.btn{display:inline-block;background:var(--ac);color:#fff;font-weight:600;text-decoration:none;padding:13px 26px;border-radius:999px;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn.s{padding:9px 18px;font-size:13px}.btn.o{background:none;color:var(--ac);border:1.5px solid var(--ac)}
+.hero{padding:64px 0 56px;background:linear-gradient(135deg,var(--ac2),var(--bg))}
+.hero h1{font-size:clamp(34px,7vw,58px);max-width:640px}
+.hero p{color:var(--mut);max-width:520px;font-size:17px;margin:16px 0 26px}
+.hero .b{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:54px 0}
+.t{text-align:center;margin-bottom:30px}.t h2{font-size:clamp(26px,5vw,36px)}.t p{color:var(--mut);margin:8px auto 0;max-width:520px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.c{background:var(--bg2);border:1px solid var(--ln);border-radius:var(--r);padding:20px}
+.c h3{font-size:19px;margin-bottom:6px}.c p{color:var(--mut);font-size:14px;margin:0}
+.ic{font-size:26px;margin-bottom:8px}
+.pr{color:var(--ac);font-weight:600;font-size:13px;margin-top:10px}
+.nt{font-size:12px;color:var(--mut);text-align:center;margin-top:14px}
+.f{max-width:520px;margin:0 auto;background:var(--bg2);border:1px solid var(--ln);border-radius:var(--r);padding:22px}
+.f label{display:block;font-size:13px;color:var(--mut);margin:12px 0 4px}
+.f input,.f select{width:100%;padding:12px;border-radius:10px;border:1px solid var(--ln);background:var(--bg);color:var(--tx);font:inherit;font-size:16px}
+.f .btn{width:100%;margin-top:16px}
+.err{color:#d94f4f;font-size:13px;min-height:18px;margin-top:8px}
+details{background:var(--bg2);border:1px solid var(--ln);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}details p{color:var(--mut);margin:8px 0 0;font-size:14px}
+footer{padding:30px 0;text-align:center;color:var(--mut);font-size:13px;border-top:1px solid var(--ln)}
+footer a{color:var(--ac)}
+.tl{aspect-ratio:1;border-radius:var(--r);display:flex;align-items:flex-end;padding:12px;color:#fff;font-size:13px;font-weight:500}.q{font-style:italic;color:var(--mut);font-size:14px}.q b{display:block;font-style:normal;color:var(--tx);margin-top:8px;font-size:13px}
+</style>
+</head>
+<body>
+<div class="rb">Site modelo de demonstração · <a href="#" data-m="Olá! Vi o modelo Alma Studio (salão de beleza) e quero um site assim.">Quero um site assim</a></div>
+
+<header><div class="w"><a class="lg" href="#topo">Alma Studio</a><a class="btn s" href="#agendar">Agendar</a></div></header>
+
+<div class="hero" id="topo"><div class="w">
+<h1>Realce a sua beleza, do seu jeito.</h1>
+<p>Cabelo, unhas, sobrancelhas e maquiagem num espaço acolhedor. Agende em poucos toques, direto pelo WhatsApp.</p>
+<div class="b"><a class="btn" href="#agendar">Agendar horário</a><a class="btn o" href="#servicos">Ver serviços</a></div>
+</div></div>
+
+<section id="servicos"><div class="w">
+<div class="t"><h2>Nossos serviços</h2><p>Tudo o que você precisa para cuidar de si.</p></div>
+<div class="g">
+<div class="c"><div class="ic">✂️</div><h3>Corte e escova</h3><p>Corte, finalização e escova para o seu estilo.</p><div class="pr">a partir de R$ 60</div></div>
+<div class="c"><div class="ic">🎨</div><h3>Coloração e mechas</h3><p>Cor com acabamento e cuidado com a saúde do fio.</p><div class="pr">a partir de R$ 150</div></div>
+<div class="c"><div class="ic">💅</div><h3>Manicure e pedicure</h3><p>Esmaltação, alongamento e spa dos pés.</p><div class="pr">a partir de R$ 40</div></div>
+<div class="c"><div class="ic">👁️</div><h3>Sobrancelhas e cílios</h3><p>Design, henna e extensão de cílios.</p><div class="pr">a partir de R$ 35</div></div>
+<div class="c"><div class="ic">💄</div><h3>Maquiagem</h3><p>Para festas, noivas e eventos.</p><div class="pr">a partir de R$ 120</div></div>
+<div class="c"><div class="ic">✨</div><h3>Estética facial</h3><p>Limpeza de pele e hidratação.</p><div class="pr">a partir de R$ 110</div></div>
+</div>
+<div class="nt">Valores ilustrativos deste modelo. No seu site entram os seus preços.</div>
+</div></section>
+
+<section><div class="w">
+<div class="t"><h2>Alguns dos nossos trabalhos</h2><p>No seu site, aqui ficam as fotos reais do seu salão.</p></div>
+<div class="g" style="grid-template-columns:repeat(auto-fill,minmax(150px,1fr))">
+<div class="tl" style="background:linear-gradient(135deg,#D98BA3,#8E3D5C)">Coloração</div>
+<div class="tl" style="background:linear-gradient(135deg,#E9B8A0,#B5546F)">Unhas</div>
+<div class="tl" style="background:linear-gradient(135deg,#C9A0DC,#6F3D8E)">Mechas</div>
+<div class="tl" style="background:linear-gradient(135deg,#F0C9A0,#C9824F)">Escova</div>
+<div class="tl" style="background:linear-gradient(135deg,#A0C9C0,#3D8E7A)">Sobrancelhas</div>
+<div class="tl" style="background:linear-gradient(135deg,#E9A0B8,#9C3D5C)">Maquiagem</div>
+</div></div></section>
+
+<section><div class="w">
+<div class="t"><h2>Quem já passou por aqui</h2></div>
+<div class="g">
+<div class="c"><p class="q">“Saí de lá me sentindo outra pessoa. Atendimento impecável!”<b>Cliente, exemplo</b></p></div>
+<div class="c"><p class="q">“Agendei pelo WhatsApp em um minuto e fui atendida na hora marcada.”<b>Cliente, exemplo</b></p></div>
+<div class="c"><p class="q">“Minha coloração ficou exatamente como eu queria.”<b>Cliente, exemplo</b></p></div>
+</div></div></section>
+
+<section id="agendar"><div class="w">
+<div class="t"><h2>Agende seu horário</h2><p>Preencha e continue a conversa pelo WhatsApp.</p></div>
+<div class="f">
+<label for="n">Seu nome</label><input id="n" autocomplete="name" maxlength="60">
+<label for="s">Serviço</label><select id="s"><option value="">Escolha</option><option>Corte e escova</option><option>Coloração e mechas</option><option>Manicure e pedicure</option><option>Sobrancelhas e cílios</option><option>Maquiagem</option><option>Estética facial</option></select>
+<label for="p">Melhor período</label><select id="p"><option>Manhã</option><option>Tarde</option><option>Noite</option></select>
+<div class="err" id="e" role="alert"></div>
+<button class="btn" id="ok" type="button">Agendar pelo WhatsApp</button>
+<div class="nt">Neste modelo, o botão leva ao WhatsApp da Toquesite.</div>
+</div></div></section>
+
+<section><div class="w"><div class="t"><h2>Onde estamos</h2></div>
+<div class="g"><div class="c"><h3>Endereço</h3><p>Rua das Flores, 123 · Centro<br>Cidade, UF</p></div>
+<div class="c"><h3>Horário</h3><p>Segunda a sábado, das 9h às 19h</p></div>
+<div class="c"><h3>Contato</h3><p>WhatsApp (11) 90000-0000<br>@almastudio</p></div></div></div></section>
+
+<footer><div class="w">Alma Studio · Modelo de demonstração<br>Criado por <a href="https://www.toquesite.belladestak.com.br/" target="_blank" rel="noopener">Toquesite</a></div></footer>
+
+<script>
+var WA="5511977138419";
+function go(m){var u="https://wa.me/"+WA+"?text="+encodeURIComponent(m);var w=window.open(u,"_blank");if(!w){location.href=u}}
+document.querySelectorAll("[data-m]").forEach(function(a){a.addEventListener("click",function(e){e.preventDefault();go(a.getAttribute("data-m"))})});
+document.getElementById("ok").addEventListener("click",function(){
+ var n=document.getElementById("n").value.trim(),s=document.getElementById("s").value,p=document.getElementById("p").value,e=document.getElementById("e");
+ e.textContent="";if(n.length<2){e.textContent="Digite o seu nome.";return}if(!s){e.textContent="Escolha o serviço.";return}
+ go("[Demonstração Alma Studio] Olá! Meu nome é "+n+". Quero agendar: "+s+". Melhor período: "+p+".");
+});
+</script>
+</body>
+</html>
